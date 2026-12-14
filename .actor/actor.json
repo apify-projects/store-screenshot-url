@@ -14,6 +14,28 @@
             "actorSpecification": 1,
             "title": "Output",
             "description": "Too see all scraped properties, export the whole dataset or select All fields instead of Overview",
+            "fields": {
+                "$schema": "http://json-schema.org/draft-07/schema#",
+                "type": "object",
+                "properties": {
+                    "startUrl": {
+                        "type": "string",
+                        "description": "URL from the input."
+                    },
+                    "url": {
+                        "type": "string",
+                        "description": "URL of the page when the screenshot was taken, after any redirects."
+                    },
+                    "screenshotUrl": {
+                        "type": "string",
+                        "description": "Public URL of the screenshot (PNG or PDF) in the run's default key-value store."
+                    },
+                    "screenshotKey": {
+                        "type": "string",
+                        "description": "Key of the screenshot record in the run's default key-value store."
+                    }
+                }
+            },
             "views": {
                 "overview": {
                     "title": "Overview",
